@@ -124,3 +124,7 @@ Where a skill names a `SUMMARY:` line, that line is what the run shows for the s
   editing files. Nothing that has to be run.
 - Say exactly what to look at, what counts as a finding, and what the report looks like.
 - Say how it ends for each of the four outcomes, including the ones that never happen.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
